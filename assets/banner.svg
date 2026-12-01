@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bannerbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141a38"/>
+      <stop offset="1" stop-color="#090b18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <clipPath id="avatarclip"><circle cx="175" cy="200" r="150"/></clipPath>
+    <clipPath id="c0"><rect x="368" y="107" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+0.6s" dur="0.56s" values="25;38;50;63;76;88;101;111" calcMode="discrete" fill="freeze"/></rect></clipPath><clipPath id="c1"><rect x="368" y="141" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+1.7s" dur="0.01s" values="564" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="368" y="175" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+2.6s" dur="1.05s" values="25;38;50;63;76;88;101;113;126;139;151;164;176;189;199" calcMode="discrete" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="368" y="209" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+3.9s" dur="0.01s" values="590" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="368" y="243" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+4.9s" dur="2.03s" values="25;38;50;63;76;88;101;113;126;139;151;164;176;189;202;214;227;239;252;265;277;290;302;315;328;340;353;365;375" calcMode="discrete" fill="freeze"/></rect></clipPath><clipPath id="c5"><rect x="368" y="277" height="31" width="0"><set attributeName="width" to="0" begin="cyc.begin"/><animate attributeName="width" begin="cyc.begin+7.0s" dur="0.01s" values="552" fill="freeze"/></rect></clipPath>
+  </defs>
+  <rect x="-10" y="0" width="1" height="1" opacity="0">
+    <animate id="cyc" attributeName="x" from="-10" to="-11" begin="0s;cyc.end" dur="13s"/>
+  </rect>
+
+  <rect x="2" y="2" width="1196" height="396" rx="24" fill="url(#bannerbg)" stroke="url(#edge)" stroke-width="3"/>
+
+  <g clip-path="url(#avatarclip)">
+    <svg x="25" y="50" width="300" height="300" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="p-bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#23305a"/>
+      <stop offset="0.6" stop-color="#121630"/>
+      <stop offset="1" stop-color="#080a17"/>
+    </radialGradient>
+    <linearGradient id="p-neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="p-body" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#3a3c4e"/>
+      <stop offset="1" stop-color="#15161f"/>
+    </radialGradient>
+    <radialGradient id="p-belly" cx="50%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dcdde6"/>
+    </radialGradient>
+    <linearGradient id="p-beak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc53d"/>
+      <stop offset="1" stop-color="#f08c00"/>
+    </linearGradient>
+    <linearGradient id="p-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b3f52"/>
+      <stop offset="1" stop-color="#20222e"/>
+    </linearGradient>
+    <radialGradient id="p-screenglow" cx="50%" cy="100%" r="60%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="p-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="p-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1024" height="1024" fill="url(#p-bg)"/>
+  <g font-family="JetBrainsMono Nerd Font, monospace" font-weight="700" fill="#8b9cff" opacity="0.16">
+    <text x="170" y="250" font-size="44">{ }</text>
+    <text x="800" y="230" font-size="40">&lt;/&gt;</text>
+    <text x="70" y="560" font-size="34">git push</text>
+    <text x="800" y="560" font-size="38">0x1F</text>
+    <text x="120" y="380" font-size="30">01101</text>
+    <text x="780" y="310" font-size="34">sudo</text>
+  </g>
+  <circle cx="512" cy="470" r="400" fill="#8b5cf6" opacity="0.10" filter="url(#p-glow)"/>
+
+  <g filter="url(#p-shadow)">
+    <!-- feet -->
+    <ellipse cx="420" cy="948" rx="80" ry="34" fill="url(#p-beak)"/>
+    <ellipse cx="604" cy="948" rx="80" ry="34" fill="url(#p-beak)"/>
+
+    <!-- body + head -->
+    <ellipse cx="512" cy="700" rx="265" ry="270" fill="url(#p-body)"/>
+    <circle cx="512" cy="395" r="205" fill="url(#p-body)"/>
+    <ellipse cx="512" cy="730" rx="190" ry="215" fill="url(#p-belly)"/>
+
+    <!-- face mask -->
+    <g fill="url(#p-belly)">
+      <ellipse cx="452" cy="405" rx="78" ry="98"/>
+      <ellipse cx="572" cy="405" rx="78" ry="98"/>
+      <ellipse cx="512" cy="478" rx="118" ry="72"/>
+    </g>
+
+    <!-- pupils -->
+    <ellipse cx="462" cy="412" rx="27" ry="36" fill="#14151d"><animate attributeName="ry" values="36;36;3;36" keyTimes="0;0.93;0.965;1" dur="5s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="562" cy="412" rx="27" ry="36" fill="#14151d"><animate attributeName="ry" values="36;36;3;36" keyTimes="0;0.93;0.965;1" dur="5s" repeatCount="indefinite"/></ellipse>
+    <circle cx="472" cy="398" r="10" fill="#fff"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;0.93;0.965;1" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="572" cy="398" r="10" fill="#fff"><animate attributeName="opacity" values="1;1;0;1" keyTimes="0;0.93;0.965;1" dur="5s" repeatCount="indefinite"/></circle>
+
+    <!-- glasses -->
+    <g fill="none" stroke="#14151d" stroke-width="15">
+      <rect x="388" y="352" width="132" height="112" rx="34" fill="#22d3ee" fill-opacity="0.10"/>
+      <rect x="504" y="352" width="132" height="112" rx="34" fill="#22d3ee" fill-opacity="0.10"/>
+    </g>
+    <path d="M 408 378 L 440 362" stroke="#fff" stroke-opacity="0.7" stroke-width="9" stroke-linecap="round"/>
+    <path d="M 524 378 L 556 362" stroke="#fff" stroke-opacity="0.7" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- beak (small smirk) -->
+    <path d="M 440 482 Q 512 452 584 482 Q 512 512 440 482 Z" fill="url(#p-beak)"/>
+    <path d="M 456 490 Q 512 534 568 490 Q 512 508 456 490 Z" fill="#e07800"/>
+
+    <!-- headphones -->
+    <path d="M 300 410 A 212 212 0 0 1 724 410" fill="none" stroke="#2a2c3a" stroke-width="30" stroke-linecap="round"/>
+    <path d="M 300 410 A 212 212 0 0 1 724 410" fill="none" stroke="url(#p-neon)" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+    <g filter="url(#p-glow)">
+      <rect x="262" y="360" width="74" height="132" rx="34" fill="url(#p-neon)"/>
+      <rect x="688" y="360" width="74" height="132" rx="34" fill="url(#p-neon)"/>
+    </g>
+    <rect x="290" y="378" width="46" height="96" rx="20" fill="#1c1d28"/>
+    <rect x="688" y="378" width="46" height="96" rx="20" fill="#1c1d28"/>
+
+    <!-- screen light on belly -->
+    <ellipse cx="512" cy="690" rx="230" ry="130" fill="url(#p-screenglow)"/>
+
+    <!-- laptop lid (back side, facing us) -->
+    <rect x="292" y="640" width="440" height="282" rx="26" fill="url(#p-lid)" stroke="#555a72" stroke-width="4"/>
+    <rect x="292" y="902" width="440" height="20" rx="8" fill="#14151d"/>
+    <!-- sticker -->
+    <g filter="url(#p-glow)">
+      <circle cx="512" cy="780" r="70" fill="none" stroke="url(#p-neon)" stroke-width="10"/>
+      <text x="512" y="803" text-anchor="middle" font-family="JetBrainsMono Nerd Font, monospace"
+            font-weight="700" font-size="64" fill="url(#p-neon)">&lt;/&gt;</text>
+    </g>
+
+    <!-- flippers on the keyboard -->
+    <ellipse cx="300" cy="660" rx="62" ry="34" transform="rotate(-25 300 660)" fill="#1d1e29"/>
+    <ellipse cx="724" cy="660" rx="62" ry="34" transform="rotate(25 724 660)" fill="#1d1e29"/>
+
+    <!-- coffee -->
+    <rect x="752" y="796" width="96" height="110" rx="16" fill="#eceef5"/>
+    <path d="M 848 822 q 40 0 40 32 q 0 32 -40 32" fill="none" stroke="#eceef5" stroke-width="16"/>
+    <rect x="752" y="796" width="96" height="22" rx="10" fill="#6b3f22"/>
+    <text x="800" y="872" text-anchor="middle" font-family="JetBrainsMono Nerd Font, monospace"
+          font-weight="700" font-size="30" fill="#8b5cf6">{;}</text>
+  </g>
+  <g fill="none" stroke="#c7cbe0" stroke-width="7" stroke-linecap="round" opacity="0.45">
+    <path d="M 783 776 q -16 -26 0 -52 q 16 -26 0 -52"/>
+    <path d="M 818 776 q -16 -26 0 -52 q 16 -26 0 -52"/>
+  </g>
+</svg>
+  </g>
+  <circle cx="175" cy="200" r="151" fill="none" stroke="url(#edge)" stroke-width="4"/>
+
+  <rect x="350" y="48" width="820" height="304" rx="14" fill="#0b0d1a" stroke="#2c3155" stroke-width="2"/>
+  <rect x="350" y="48" width="820" height="40" rx="14" fill="#171a30"/>
+  <rect x="350" y="74" width="820" height="14" fill="#171a30"/>
+  <circle cx="378" cy="68" r="7" fill="#ff5f57"/>
+  <circle cx="401" cy="68" r="7" fill="#febc2e"/>
+  <circle cx="424" cy="68" r="7" fill="#28c840"/>
+  <text x="760" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="16" fill="#7d84a8">pablo@arch: ~</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" xml:space="preserve">
+    <text x="372" y="128" clip-path="url(#c0)"><tspan fill="#22d3ee">$</tspan><tspan fill="#e6e9f5"> whoami</tspan></text><text x="372" y="162" fill="#8b9cff" clip-path="url(#c1)">pablo-pedroche  # telecom engineering @ UCLM</text><text x="372" y="196" clip-path="url(#c2)"><tspan fill="#22d3ee">$</tspan><tspan fill="#e6e9f5"> ls ~/projects</tspan></text><text x="372" y="230" fill="#8b9cff" clip-path="url(#c3)">go-en-red  batuta  lunawindow  norah-health-ai</text><text x="372" y="264" clip-path="url(#c4)"><tspan fill="#22d3ee">$</tspan><tspan fill="#e6e9f5"> ./go-en-red --vs ia-experta</tspan></text><text x="372" y="298" fill="#f472b6" clip-path="url(#c5)">> you lost. again. the penguin always wins.</text>
+    
+<g opacity="0">
+  <set attributeName="opacity" to="0" begin="cyc.begin"/>
+  <set attributeName="opacity" to="1" begin="cyc.begin+8s"/>
+  <text x="372" y="332" fill="#22d3ee">$</text>
+  <rect x="397.2" y="314" width="12.6" height="23" fill="#e6e9f5">
+    <animate attributeName="opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/>
+  </rect>
+</g>
+  </g>
+</svg>
